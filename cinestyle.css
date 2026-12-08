@@ -1,0 +1,12 @@
+.cinenav{
+    
+    background-color: rgb(253, 240, 255);
+    display: flex;
+    justify-content:space-between;
+    padding: auto;
+}
+#brand{
+    text-align: center;
+    font-style: oblique;
+    color: coral;
+}
